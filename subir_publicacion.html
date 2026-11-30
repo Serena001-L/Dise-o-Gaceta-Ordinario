@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Selecciona la categoría de tu publicación para Gaceta UNSIS.">
+    <title>Nueva publicación | Gaceta UNSIS</title>
+    <link rel="stylesheet" href="subir_publicacion.css">
+</head>
+
+<body>
+    <header id="header">
+        <h1>Nueva publicación</h1>
+        <p>Selecciona la categoría para tu publicación</p>
+    </header>
+
+    <main id="contenedor_principal">
+        <form action="" method="post">
+            <section id="seccion">
+                <h2>Categoría de la publicación</h2>
+                <p id="descripcion">Elige una de las siguientes categorías:</p>
+
+                <div id="categorias">
+
+                    <label for="noticias" id="opcion_noticias">
+                        <input type="radio" id="noticias" name="categoria_publicacion" value="noticias" required>
+                        Noticias
+                    </label>
+
+                    <label for="avisos" id="opcion_avisos">
+                        <input type="radio" id="avisos" name="categoria_publicacion" value="avisos">
+                        Avisos
+                    </label>
+
+                    <label for="convocatorias" id="opcion_convocatorias">
+                        <input type="radio" id="convocatorias" name="categoria_publicacion" value="convocatorias">
+                        Convocatorias
+                    </label>
+
+                    <label for="eventos" id="opcion_eventos">
+                        <input type="radio" id="eventos" name="categoria_publicacion" value="eventos">
+                        Eventos
+                    </label>
+
+                </div>
+
+                <div id="contenedor_boton">
+                    <button type="submit">Continuar</button>
+                </div>
+            </section>
+        </form>
+    </main>
+</body>
+
+</html>

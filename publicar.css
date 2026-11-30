@@ -1,0 +1,144 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f7f7;
+    color: #242424;
+}
+
+.header {
+    background-color: #6B1D2F;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 30px 4%;
+}
+
+.header h1 {
+    font-size: 22px;
+    margin: 0 0 8px;
+}
+
+.header p {
+    margin: 0;
+}
+
+.instrucciones {
+    width: 92%;
+    margin: 24px auto;
+    padding: 16px 20px;
+    background-color: #F9FAFB;
+    border-left: 5px solid #6B1D2F;
+    border-radius: 8px;
+}
+
+.instrucciones h2 {
+    margin-top: 0;
+    font-size: 18px;
+}
+
+.instrucciones p {
+    margin: 8px 0;
+}
+
+.contenedor_principal {
+    width: 92%;
+    margin: 24px auto 40px;
+    display: flex;
+    gap: 22px;
+    align-items: flex-start;
+}
+
+.columna-izquierda,
+.columna-derecha {
+    flex: 1;
+    min-width: 0;
+    background-color: white;
+    padding: 16px;
+    border-radius: 12px;
+}
+
+.seccion {
+    background-color: #F9FAFB;
+    padding: 16px;
+    margin-bottom: 18px;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+}
+
+.seccion:last-child {
+    margin-bottom: 0;
+}
+
+fieldset {
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 16px;
+    min-width: 0;
+}
+
+legend {
+    padding: 0 8px;
+    font-weight: bold;
+    color: #6B1D2F;
+}
+
+.seccion p {
+    margin: 14px 0;
+}
+
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #bdbdbd;
+    border-radius: 8px;
+    background-color: white;
+    color: #242424;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+input[type="file"] {
+    padding: 9px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: 2px solid #6B1D2F;
+    outline-offset: 1px;
+}
+
+button {
+    width: 100%;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 25px;
+    background-color: #6B1D2F;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #521525;
+}
