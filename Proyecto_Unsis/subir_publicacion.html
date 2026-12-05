@@ -15,14 +15,14 @@
 
     <nav class="gaceta-menu">
 
-        <div class="gaceta-marca"><img src="imagenes/logo.png" alt="Logo UNSIS">Gaceta UNSIS</div>
+        <div class="gaceta-marca"><img src="imagenes/logo.jpg" alt="Logo UNSIS">Gaceta UNSIS</div>
 
         <div class="gaceta-enlaces">
             <a href="inicio.html">Inicio</a>
-            <a href="publicar%202.html" aria-current="page">Publicar</a>
+            <a href="subir_publicacion.html" aria-current="page">Publicar</a>
             <a href="avisos.html">Avisos</a>
-            <a href="eventos.html">Eventos</a>
-            <a href="convocatorias.html">Convocatorias</a>
+            <a href="Eventos.html">Eventos</a>
+            <a href="Convocatorias.html">Convocatorias</a>
             <a href="Noticias.html">Noticias</a>
         </div>
 
@@ -78,6 +78,22 @@
         </form>
 
     </main>
+
+    <script>
+        document.querySelector('form').addEventListener('submit', function (e) {
+            e.preventDefault();
+            var destinos = {
+                noticias: 'publicar%202.html',
+                avisos: 'formulario-aviso.html',
+                convocatorias: 'publicar.html',
+                eventos: 'Publicar_Eventos.html'
+            };
+            var elegida = document.querySelector('input[name="categoria_publicacion"]:checked');
+            if (elegida) {
+                window.location.href = destinos[elegida.value];
+            }
+        });
+    </script>
 
 </body>
 
