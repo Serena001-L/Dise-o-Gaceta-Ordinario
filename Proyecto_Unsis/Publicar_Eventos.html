@@ -4,176 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gaceta UNSIS - Publicar Evento</title>
-    <style>
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: Arial, sans-serif;
-        }
-
-        body {
-            background-color: #f4f4f4;
-            color: #333;
-        }
-
-        header {
-            background-color: #6B1D2F;
-            color: white;
-            padding: 15px 30px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        header h1 {
-            font-size: 22px;
-        }
-
-        header p {
-            font-size: 14px;
-        }
-
-        main {
-            width: 90%;
-            max-width: 800px;
-            margin: 30px auto;
-        }
-
-        .titulo h2 {
-            color: #6B1D2F;
-            font-size: 24px;
-            margin-bottom: 5px;
-        }
-
-        .titulo p {
-            color: #666;
-            margin-bottom: 25px;
-            font-size: 14px;
-        }
-
-        .formulario {
-            background-color: white;
-            padding: 25px;
-            border: 1px solid #ddd;
-            border-top: 4px solid #6B1D2F;
-        }
-
-        form {
-            display: flex;
-            flex-direction: column;
-            gap: 20px;
-        }
-
-        fieldset {
-            border: 1px solid #ccc;
-            padding: 20px;
-            border-radius: 4px;
-        }
-
-        legend {
-            color: #6B1D2F;
-            font-weight: bold;
-            padding: 0 8px;
-            font-size: 15px;
-        }
-
-        .campo {
-            margin-bottom: 15px;
-            display: flex;
-            flex-direction: column;
-        }
-
-        .opciones {
-            margin-bottom: 15px;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        label {
-            font-size: 14px;
-            font-weight: bold;
-            margin-bottom: 5px;
-            color: #444;
-        }
-
-        input, select, textarea {
-            width: 100%;
-            padding: 8px 10px;
-            border: 1px solid #ccc;
-            border-radius: 4px;
-            font-size: 14px;
-        }
-
-        .opciones input {
-            width: auto;
-        }
-
-        textarea {
-            resize: vertical;
-            min-height: 80px;
-        }
-
-        .btnguardar {
-            background-color: #6B1D2F;
-            color: white;
-            border: none;
-            padding: 12px 20px;
-            font-size: 15px;
-            font-weight: bold;
-            cursor: pointer;
-            border-radius: 4px;
-            align-self: flex-start;
-        }
-
-        .regresar {
-            text-align: center;
-            margin-top: 25px;
-            padding-top: 15px;
-        }
-
-        .btnregresar {
-            display: inline-block;
-            color: #6B1D2F;
-            text-decoration: none;
-            font-size: 14px;
-            font-weight: bold;
-            border: 1px solid #6B1D2F;
-            padding: 10px 20px;
-            border-radius: 4px;
-            background-color: white;
-        }
-
-        @media (max-width: 768px) {
-            header {
-                flex-direction: column;
-                text-align: center;
-                gap: 5px;
-            }
-
-            main {
-                width: 95%;
-                margin: 15px auto;
-            }
-
-            .formulario {
-                padding: 15px;
-            }
-
-            .btnguardar, .btnregresar {
-                display: block;
-                width: 100%;
-                text-align: center;
-            }
-        }
-    </style>
+    <link rel="stylesheet" href="estilos.css">
 </head>
 <body>
 
-    <header>
-        <h1>Gaceta UNSIS</h1>
-        <p>Publicar Nuevo Evento</p>
+    <header class="gaceta-menu">
+        <a class="gaceta-marca" href="inicio.html"><img src="imagenes/logo.png" alt="Logo UNSIS">Gaceta UNSIS</a>
+        <nav class="gaceta-enlaces" aria-label="Navegación principal">
+            <a href="inicio.html">Inicio</a>
+            <a href="subir_publicacion.html" class="seleccionado">Publicar</a>
+            <a href="avisos.html">Avisos</a>
+            <a href="Eventos.html">Eventos</a>
+            <a href="Convocatorias.html">Convocatorias</a>
+            <a href="Noticias.html">Noticias</a>
+        </nav>
     </header>
 
     <main>
