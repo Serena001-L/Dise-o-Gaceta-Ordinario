@@ -6,16 +6,17 @@
   <title>Publicar aviso | Gaceta UNSIS</title>
   <link rel="stylesheet" href="estilos.css">
 </head>
-<body>
+<body class="pagina-aviso-form">
 
-  <header class="encabezado">
-    <a href="inicio.html" class="logo">Gaceta UNSIS</a>
-    <nav>
+  <header class="gaceta-menu">
+    <a class="gaceta-marca" href="inicio.html">Gaceta UNSIS</a>
+    <nav class="gaceta-enlaces" aria-label="Navegación principal">
       <a href="inicio.html">Inicio</a>
-      <a href="#">Noticias</a>
-      <a href="avisos.html" class="activo">Avisos</a>
-      <a href="#">Eventos</a>
-      <a href="#">Convocatorias</a>
+      <a href="subir_publicacion.html" class="seleccionado">Publicar</a>
+      <a href="avisos.html">Avisos</a>
+      <a href="Eventos.html">Eventos</a>
+      <a href="index(2).html">Convocatorias</a>
+      <a href="Noticias.html">Noticias</a>
     </nav>
   </header>
 
@@ -23,7 +24,7 @@
     <h1>Publicar aviso</h1>
     <p class="subtitulo">Llena los datos para enviar un aviso a la comunidad universitaria.</p>
 
-    <form id="formAviso">
+    <form id="formAviso" method="post">
       <fieldset>
         <div class="campo">
           <label for="titulo">Título del aviso</label>
@@ -31,11 +32,21 @@
         </div>
 
         <div class="campo">
-          <label>Prioridad</label>
-          <div class="opciones">
-            <label><input type="radio" name="prioridad" value="Urgente" required> Urgente</label>
-            <label><input type="radio" name="prioridad" value="Importante"> Importante</label>
-            <label><input type="radio" name="prioridad" value="Informativo"> Informativo</label>
+          <span id="etiqueta-prioridad" class="etiqueta-campo">Prioridad</span>
+
+          <div class="opciones" role="group" aria-labelledby="etiqueta-prioridad">
+            <label>
+              <input type="radio" name="prioridad" value="Urgente" required>
+              Urgente
+            </label>
+            <label>
+              <input type="radio" name="prioridad" value="Importante">
+              Importante
+            </label>
+            <label>
+              <input type="radio" name="prioridad" value="Informativo">
+              Informativo
+            </label>
           </div>
         </div>
 
@@ -61,6 +72,7 @@
             <label for="inicio">Fecha de inicio</label>
             <input type="date" id="inicio" name="inicio" required>
           </div>
+
           <div class="campo">
             <label for="vigencia">Vigente hasta</label>
             <input type="date" id="vigencia" name="vigencia" required>
@@ -74,36 +86,14 @@
       </fieldset>
 
       <div class="botones">
-        <button type="submit" class="boton">Publicar aviso</button>
-        <button type="reset" class="boton secundario">Limpiar</button>
+        <button type="button" class="boton">Publicar aviso</button>
+        <button type="button" class="boton secundario">Limpiar</button>
         <a href="avisos.html" class="boton secundario">Cancelar</a>
       </div>
-
-      <p class="mensaje" id="mensaje" role="status"></p>
     </form>
   </main>
 
   <footer>Universidad de la Sierra Sur | Gaceta Universitaria</footer>
-
-  <script>
-    const form = document.getElementById("formAviso");
-    const mensaje = document.getElementById("mensaje");
-
-    form.addEventListener("submit", function (e) {
-      e.preventDefault();
-      const inicio = document.getElementById("inicio").value;
-      const vigencia = document.getElementById("vigencia").value;
-
-      mensaje.style.display = "block";
-      if (vigencia < inicio) {
-        mensaje.textContent = "La fecha de vigencia debe ser igual o posterior a la fecha de inicio.";
-        return;
-      }
-      // Aquí después se enviarán los datos a la base de datos o al servidor.
-      mensaje.textContent = "Aviso publicado: " + document.getElementById("titulo").value;
-      form.reset();
-    });
-  </script>
 
 </body>
 </html>

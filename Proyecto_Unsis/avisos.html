@@ -6,16 +6,17 @@
   <title>Avisos | Gaceta UNSIS</title>
   <link rel="stylesheet" href="estilos.css">
 </head>
-<body>
+<body class="pagina-avisos">
 
-  <header class="encabezado">
-    <a href="inicio.html" class="logo">Gaceta UNSIS</a>
-    <nav>
+  <header class="gaceta-menu">
+    <a class="gaceta-marca" href="inicio.html">Gaceta UNSIS</a>
+    <nav class="gaceta-enlaces" aria-label="Navegación principal">
       <a href="inicio.html">Inicio</a>
-      <a href="#">Noticias</a>
-      <a href="avisos.html" class="activo">Avisos</a>
-      <a href="#">Eventos</a>
-      <a href="#">Convocatorias</a>
+      <a href="subir_publicacion.html">Publicar</a>
+      <a href="avisos.html" aria-current="page">Avisos</a>
+      <a href="Eventos.html">Eventos</a>
+      <a href="index(2).html">Convocatorias</a>
+      <a href="Noticias.html">Noticias</a>
     </nav>
   </header>
 
@@ -28,13 +29,14 @@
       <a class="boton" href="formulario-aviso.html">Publicar aviso</a>
     </div>
 
-    <input class="buscador" type="search" id="buscar" placeholder="Buscar avisos" aria-label="Buscar avisos">
+    <input class="buscador" type="search" id="buscar"
+           placeholder="Buscar avisos" aria-label="Buscar avisos">
 
     <div class="filtros" id="filtros">
-      <button class="activo" data-filtro="todos">Todos</button>
-      <button data-filtro="urgente">Urgente</button>
-      <button data-filtro="importante">Importante</button>
-      <button data-filtro="informativo">Informativo</button>
+      <button type="button" class="activo" data-filtro="todos">Todos</button>
+      <button type="button" data-filtro="urgente">Urgente</button>
+      <button type="button" data-filtro="importante">Importante</button>
+      <button type="button" data-filtro="informativo">Informativo</button>
     </div>
 
     <section id="lista">
@@ -63,9 +65,11 @@
       </article>
     </section>
 
-    <p id="vacio" class="subtitulo" hidden>No hay avisos que coincidan con tu búsqueda.</p>
+    <p id="vacio" class="subtitulo" hidden>
+      No hay avisos que coincidan con tu búsqueda.
+    </p>
 
-    <section class="tarjeta" style="margin-top:24px">
+    <section class="tarjeta avisos-vencidos">
       <h2>Avisos vencidos</h2>
       <p>Consulta los avisos que ya no están vigentes.</p>
       <a class="boton secundario" href="#">Ver archivo</a>
@@ -73,38 +77,6 @@
   </main>
 
   <footer>Universidad de la Sierra Sur | Gaceta Universitaria</footer>
-
-  <script>
-    const botones = document.querySelectorAll("#filtros button");
-    const avisos = document.querySelectorAll(".aviso");
-    const buscador = document.getElementById("buscar");
-    const vacio = document.getElementById("vacio");
-    let filtroActual = "todos";
-
-    function aplicarFiltros() {
-      const texto = buscador.value.toLowerCase();
-      let visibles = 0;
-      avisos.forEach(function (aviso) {
-        const coincidePrioridad = filtroActual === "todos" || aviso.dataset.prioridad === filtroActual;
-        const coincideTexto = aviso.textContent.toLowerCase().includes(texto);
-        const mostrar = coincidePrioridad && coincideTexto;
-        aviso.style.display = mostrar ? "" : "none";
-        if (mostrar) visibles++;
-      });
-      vacio.hidden = visibles > 0;
-    }
-
-    botones.forEach(function (boton) {
-      boton.addEventListener("click", function () {
-        botones.forEach(function (b) { b.classList.remove("activo"); });
-        boton.classList.add("activo");
-        filtroActual = boton.dataset.filtro;
-        aplicarFiltros();
-      });
-    });
-
-    buscador.addEventListener("input", aplicarFiltros);
-  </script>
 
 </body>
 </html>

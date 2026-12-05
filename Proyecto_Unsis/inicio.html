@@ -1,70 +1,176 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Inicio | Gaceta UNSIS</title>
   <link rel="stylesheet" href="estilos.css">
 </head>
-<body>
 
-  <header class="encabezado">
-    <a href="inicio.html" class="logo">Gaceta UNSIS</a>
-    <nav>
-      <a href="inicio.html" class="activo">Inicio</a>
-      <a href="#">Noticias</a>
+<body class="pagina-inicio">
+
+  <header class="gaceta-menu">
+    <a class="gaceta-marca" href="inicio.html">Gaceta UNSIS</a>
+
+    <nav class="gaceta-enlaces" aria-label="Navegación principal">
+      <a href="inicio.html" aria-current="page">Inicio</a>
+      <a href="subir_publicacion.html">Publicar</a>
       <a href="avisos.html">Avisos</a>
-      <a href="#">Eventos</a>
-      <a href="#">Convocatorias</a>
+      <a href="Eventos.html">Eventos</a>
+      <a href="index(2).html">Convocatorias</a>
+      <a href="Noticias.html">Noticias</a>
     </nav>
   </header>
 
   <main>
     <h1>Inicio</h1>
-    <p class="subtitulo">Encuentra lo que necesitas de la comunidad UNSIS en pocos clics.</p>
+    <p class="subtitulo">
+      Encuentra lo que necesitas de la comunidad UNSIS en pocos clics.
+    </p>
 
-    <input class="buscador" type="search" placeholder="Buscar noticias, avisos, eventos o convocatorias" aria-label="Buscar">
+    <input class="buscador" type="search" placeholder="Buscar noticias, avisos, eventos o convocatorias"
+      aria-label="Buscar en la gaceta">
 
-    <section class="carrusel">
-      <h2>Carrusel de noticias destacadas</h2>
-      <p>Aquí se mostrarán las noticias más relevantes de la universidad.</p>
+    <section class="galeria-unsis" aria-labelledby="titulo-galeria">
+      <h2 id="titulo-galeria">La UNSIS en imágenes</h2>
+
+      <div class="fotos-unsis">
+        <figure>
+          <img src="imagenes/entrada-unsis.webp" alt="Entrada principal de la Universidad de la Sierra Sur">
+          <figcaption>
+            Entrada principal
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="imagenes/campus-unsis.webp" alt="Edificios y jardines del campus de Miahuatlán">
+          <figcaption>
+            Campus de Miahuatlán
+          </figcaption>
+        </figure>
+
+        <figure>
+          <img src="imagenes/biblioteca-unsis.webp" alt="Domo blanco y entrada de la biblioteca de la UNSIS">
+          <figcaption>
+            Biblioteca universitaria
+          </figcaption>
+        </figure>
+      </div>
     </section>
 
-    <section class="accesos">
+    <section class="accesos" aria-label="Accesos directos">
       <article class="tarjeta">
         <h2>Noticias</h2>
         <p>Lo más reciente de la universidad.</p>
-        <a class="boton" href="#">Ver noticias</a>
+        <a class="boton" href="Noticias.html">Ver noticias</a>
       </article>
+
       <article class="tarjeta">
         <h2>Avisos</h2>
-        <p>Con prioridad y vigencia.</p>
+        <p>Consulta los avisos por prioridad y vigencia.</p>
         <a class="boton" href="avisos.html">Ver avisos</a>
       </article>
+
       <article class="tarjeta">
         <h2>Eventos</h2>
-        <p>Fecha, hora y lugar.</p>
-        <a class="boton" href="#">Ver eventos</a>
+        <p>Consulta la fecha, hora y lugar de las actividades.</p>
+        <a class="boton" href="Eventos.html">Ver eventos</a>
       </article>
+
       <article class="tarjeta">
         <h2>Convocatorias</h2>
-        <p>Vigentes y cerradas.</p>
-        <a class="boton" href="#">Ver convocatorias</a>
+        <p>Consulta las convocatorias vigentes y cerradas.</p>
+        <a class="boton" href="index(2).html">Ver convocatorias</a>
       </article>
     </section>
 
-    <section class="dos-columnas">
+    <section class="dos-columnas" aria-label="Calendario y próximos eventos">
       <div>
-        <h2>Noviembre 2026</h2>
-        <div class="calendario">Calendario mensual</div>
+        <h2 id="titulo-calendario">Noviembre 2026</h2>
+
+        <div class="calendario">
+          <table class="calendario-tabla" aria-labelledby="titulo-calendario">
+            <thead>
+              <tr>
+                <th scope="col">Lun</th>
+                <th scope="col">Mar</th>
+                <th scope="col">Mié</th>
+                <th scope="col">Jue</th>
+                <th scope="col">Vie</th>
+                <th scope="col">Sáb</th>
+                <th scope="col">Dom</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td>1</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>3</td>
+                <td>4</td>
+                <td>5</td>
+                <td>6</td>
+                <td>7</td>
+                <td>8</td>
+              </tr>
+              <tr>
+                <td>9</td>
+                <td>10</td>
+                <td>11</td>
+                <td>12</td>
+                <td>13</td>
+                <td>14</td>
+                <td>15</td>
+              </tr>
+              <tr>
+                <td>16</td>
+                <td>17</td>
+                <td>18</td>
+                <td>19</td>
+                <td>20</td>
+                <td>21</td>
+                <td>22</td>
+              </tr>
+              <tr>
+                <td>23</td>
+                <td>24</td>
+                <td>25</td>
+                <td>26</td>
+                <td>27</td>
+                <td>28</td>
+                <td>29</td>
+              </tr>
+              <tr>
+                <td>30</td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+                <td></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
+
       <div>
         <h2>Próximos eventos</h2>
+
         <div class="evento">
           <small>Académico</small>
           <strong>Conferencia universitaria</strong>
           <small>Fecha por definir · Lugar por confirmar</small>
         </div>
+
         <div class="evento">
           <small>Cultural</small>
           <strong>Encuentro cultural</strong>
@@ -77,4 +183,5 @@
   <footer>Universidad de la Sierra Sur | Gaceta Universitaria</footer>
 
 </body>
+
 </html>
