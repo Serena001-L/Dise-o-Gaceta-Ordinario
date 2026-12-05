@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convocatorias | Gaceta UNSIS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="convocatorias.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="Convocatorias.html" class="site-header__brand">Gaceta UNSIS</a>
+      <nav class="site-nav" aria-label="Navegación principal">
+        <ul class="site-nav__list">
+          <li><a href="inicio.html" class="site-nav__link">Inicio</a></li>
+          <li><a href="publicar.html" class="site-nav__link">Publicar</a></li>
+          <li><a href="avisos.html" class="site-nav__link">Avisos</a></li>
+          <li><a href="Eventos.html" class="site-nav__link">Eventos</a></li>
+          <li><a href="Convocatorias.html" class="site-nav__link site-nav__link--active" aria-current="page">Convocatorias</a></li>
+          <li><a href="Noticias.html" class="site-nav__link">Noticias</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container page-sheet">
+      
+      <header class="page-header">
+        <h1 class="page-header__title">Convocatorias</h1>
+      </header>
+
+
+      <section class="search-section" aria-label="Buscador de convocatorias">
+        <form action="#" method="get" class="search-form">
+          <label for="search-input" class="search-form__label">Buscar</label>
+          <div class="search-form__control">
+            <svg class="search-form__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input 
+              type="search" 
+              id="search-input" 
+              name="q" 
+              class="search-form__input" 
+              placeholder="Buscar convocatoria"
+            >
+          </div>
+        </form>
+      </section>
+
+      <div class="content-layout">
+        
+        
+        <section class="announcements-section" aria-labelledby="announcements-heading">
+          <h2 id="announcements-heading" class="visually-hidden">Listado de convocatorias disponibles</h2>
+          
+          <div class="announcements-grid">
+
+            <article class="card">
+              <header class="card__header">
+                <span class="badge badge--active">Vigente</span>
+                <div class="card__deadline">
+                  <span class="card__deadline-label">FECHA LÍMITE</span>
+                  <time datetime="2026-11-20" class="card__deadline-date">20 nov 2026</time>
+                </div>
+              </header>
+
+              <div class="card__body">
+                <span class="card__category">Becas</span>
+                <h3 class="card__title">Becas de apoyo a la titulación 2026</h3>
+                
+                <p class="card__audience">Dirigido a: Estudiantes de licenciatura</p>
+
+                <div class="card__requirements">
+                  <h4 class="card__requirements-title">REQUISITOS</h4>
+                  <hr class="card__divider">
+                </div>
+              </div>
+
+              <footer class="card__footer">
+                <p class="card__meta">Bases de la beca · PDF</p>
+                <a href="#descargar-becas" class="btn btn--outline">Descargar bases</a>
+              </footer>
+            </article>
+
+            <article class="card">
+              <header class="card__header">
+                <span class="badge badge--active">Vigente</span>
+                <div class="card__deadline">
+                  <span class="card__deadline-label">FECHA LÍMITE</span>
+                  <time datetime="2026-12-04" class="card__deadline-date">04 dic 2026</time>
+                </div>
+              </header>
+
+              <div class="card__body">
+                <span class="card__category">Movilidad</span>
+                <h3 class="card__title">Movilidad</h3>
+                
+                <p class="card__audience">Dirigido a: Estudiantes de licenciatura</p>
+
+                <div class="card__requirements">
+                  <h4 class="card__requirements-title">REQUISITOS</h4>
+                  <hr class="card__divider">
+                </div>
+              </div>
+
+              <footer class="card__footer">
+                <p class="card__meta">Portal de movilidad · Enlace externo</p>
+                <a href="#portal-movilidad" class="btn btn--outline" aria-label="Abrir portal de movilidad en enlace externo">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </footer>
+            </article>
+
+            <article class="card">
+              <header class="card__header">
+                <span class="badge badge--closed">Cerrada</span>
+                <div class="card__deadline">
+                  <span class="card__deadline-label">FECHA LÍMITE</span>
+                  <time datetime="2026-10-23" class="card__deadline-date">23 oct 2026</time>
+                </div>
+              </header>
+
+              <div class="card__body">
+                <span class="card__category">Investigación</span>
+                <h3 class="card__title">Proyectos de investigación estudiantil</h3>
+                
+                <p class="card__audience">Dirigido a: Estudiantes y docentes</p>
+
+                <div class="card__requirements">
+                  <h4 class="card__requirements-title">REQUISITOS</h4>
+                  <hr class="card__divider">
+                </div>
+              </div>
+
+              <footer class="card__footer">
+                <p class="card__meta">Bases de proyectos · PDF · 320 KB</p>
+                <a href="#consultar-proyectos" class="btn btn--outline">Consultar bases</a>
+              </footer>
+            </article>
+            <article class="card">
+              <header class="card__header">
+                <span class="badge badge--closed">Cerrada</span>
+                <div class="card__deadline">
+                  <span class="card__deadline-label">FECHA LÍMITE</span>
+                  <time datetime="2026-09-30" class="card__deadline-date">30 sep 2026</time>
+                </div>
+              </header>
+
+              <div class="card__body">
+                <span class="card__category">Cultura</span>
+                <h3 class="card__title">Concursos</h3>
+                
+                <p class="card__audience">Dirigido a: Comunidad universitaria</p>
+
+                <div class="card__requirements">
+                  <h4 class="card__requirements-title">REQUISITOS</h4>
+                  <hr class="card__divider">
+                </div>
+              </div>
+
+              <footer class="card__footer">
+                <p class="card__meta">Enlace externo</p>
+                <a href="#enlace-cultura" class="btn btn--outline" aria-label="Abrir convocatoria de cultura en enlace externo">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </footer>
+            </article>
+
+          </div>
+        </section>
+        <aside class="info-aside" aria-labelledby="aside-heading">
+          <div class="info-aside__box">
+            <h2 id="aside-heading" class="info-aside__title">Información editorial</h2>
+            <p class="info-aside__text">
+              Las fechas límite cierran a las 18:00 horas (tiempo del centro) del día indicado en cada publicación oficial.
+            </p>
+            <h3 class="info-aside__subtitle">Categorías publicadas</h3>
+            <ul class="info-aside__tags">
+              <li><span class="tag">Becas</span></li>
+              <li><span class="tag">Movilidad</span></li>
+              <li><span class="tag">Investigación</span></li>
+              <li><span class="tag">Cultura</span></li>
+            </ul>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+<footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p class="site-footer__copy">Universidad de la Sierra Sur | Gaceta Universitaria</p>
+    </div>
+  </footer>
+</body>
+</html>

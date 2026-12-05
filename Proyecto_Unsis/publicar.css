@@ -1,174 +1,292 @@
-
-html {
-    background: #ededed;
+:root {
+  --color-guinda: #6b1d2f;
+  --color-guinda-hover: #541524;
+  --color-guinda-suave: #f8eff1;
+  --color-fondo-exterior: #e5e7eb;
+  --color-blanco: #ffffff;
+  --color-texto: #000000;
+  --color-texto-secundario: #000000;
+  --color-borde-input: #b8bec8;
+  --color-borde-tarjeta: #e2d8db;
+  --color-borde-suave: #e5e7eb;
+  --fuente-principal: 'Inter', system-ui, -apple-system, sans-serif;
 }
 
-* {
-    box-sizing: border-box;
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    min-height: 100vh;
-    margin: 0 1cm;
-    display: flex;
-    flex-direction: column;
-    background: #ffffff;
-    color: #161616;
-    font: 16px/1.5 Arial, Helvetica, sans-serif;
+  font-family: var(--fuente-principal);
+  background-color: var(--color-fondo-exterior);
+  color: var(--color-texto);
+  line-height: 1.5;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
 }
 
-.header {
-    margin: 0 -1cm;
-    padding: 30px 4%;
-    background: #6b1d2f;
-    color: #ffffff;
-    text-align: center;
+.site-header {
+  background-color: var(--color-guinda);
+  color: var(--color-blanco);
+  width: 100%;
 }
 
-.header h1 {
-    margin: 0 0 8px;
-    font-size: 30px;
+.site-header__inner {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px;
+  gap: 16px;
 }
 
-.header p {
-    margin: 0;
+.site-header__brand {
+  color: var(--color-blanco);
+  text-decoration: none;
+  font-size: 1.35rem;
+  font-weight: 700;
+  letter-spacing: -0.01em;
 }
 
-.instrucciones {
-    width: 92%;
-    max-width: 1100px;
-    margin: 24px auto;
-    padding: 16px 20px;
-    background: #f9fafb;
-    border-left: 5px solid #6b1d2f;
-    border-radius: 8px;
+.site-nav__list {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
 }
 
-.instrucciones h3 {
-    margin-top: 0;
-    color: #6b1d2f;
+.site-nav__link {
+  display: inline-block;
+  color: rgba(255, 255, 255, 0.92);
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 500;
+  padding: 6px 14px;
+  border-radius: 6px;
+  transition: background-color 0.2s ease;
 }
 
-.instrucciones ul {
-    margin-bottom: 0;
+.site-nav__link:hover {
+  background-color: rgba(0, 0, 0, 0.18);
+  color: var(--color-blanco);
 }
 
-.contenedor_principal {
-    width: 92%;
-    max-width: 1100px;
-    margin: 6px auto 40px;
-    display: flex;
-    gap: 0;
-    align-items: stretch;
-    background: #f9fafb;
-    border: 1px solid #e0e0e0;
-    border-radius: 12px;
-    padding: 16px;
+.site-nav__link--active {
+  background-color: rgba(0, 0, 0, 0.28);
+  color: var(--color-blanco);
+  font-weight: 600;
 }
 
-.columna-izquierda,
-.columna-derecha {
-    flex: 1;
-    min-width: 0;
-    padding: 0;
-    background: transparent;
+.main-content {
+  flex: 1;
+  width: 100%;
 }
 
-.seccion {
-    height: 100%;
-    margin-bottom: 0;
-    padding: 16px;
-    background: transparent;
-    border: none;
-    border-radius: 0;
+.page-sheet {
+  width: calc(100% - 80px);
+  margin: 0 auto;
+  background-color: var(--color-blanco);
+  padding: 32px 64px 48px;
+  min-height: calc(100vh - 115px);
 }
 
-fieldset {
-    min-width: 0;
-    padding: 16px;
-    border: 1px solid #cccccc;
-    border-radius: 8px;
+.page-header {
+  margin-bottom: 24px;
 }
 
-legend {
-    padding: 0 8px;
-    color: #6b1d2f;
-    font-weight: bold;
+.page-header__title {
+  color: var(--color-guinda);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1.2;
 }
 
-.campo {
-    margin-bottom: 20px;
+.page-header__subtitle {
+  color: var(--color-texto-secundario);
+  margin-top: 8px;
+  font-size: 0.95rem;
 }
 
-.campo label {
-    display: block;
-    margin-bottom: 7px;
-    font-weight: bold;
+.form-container {
+  background-color: var(--color-guinda-suave);
+  border: 1px solid var(--color-borde-tarjeta);
+  border-radius: 10px;
+  padding: 28px;
+  width: 100%;
 }
 
-.campo input,
-.campo select,
-.campo textarea {
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 20px;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.form-row .form-group {
+  margin-bottom: 0;
+}
+
+.form-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--color-texto);
+  margin-bottom: 6px;
+}
+
+.form-required {
+  color: var(--color-guinda);
+}
+
+.form-input {
+  width: 100%;
+  height: 44px;
+  padding: 10px 14px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: var(--color-texto);
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-borde-input);
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-input::placeholder {
+  color: #6b7280;
+}
+
+.form-input:focus {
+  border-color: var(--color-guinda);
+  box-shadow: 0 0 0 3px rgba(107, 29, 47, 0.12);
+}
+
+.form-help {
+  font-size: 0.8rem;
+  color: var(--color-texto-secundario);
+  margin-top: 5px;
+}
+
+.form-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 28px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-borde-tarjeta);
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+  white-space: nowrap;
+}
+
+.btn--outline {
+  color: var(--color-guinda);
+  background-color: var(--color-blanco);
+  border: 1px solid var(--color-guinda);
+}
+
+.btn--outline:hover {
+  background-color: var(--color-guinda);
+  color: var(--color-blanco);
+}
+
+.btn--primary {
+  background-color: var(--color-guinda);
+  color: var(--color-blanco);
+  border: 1px solid var(--color-guinda);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-guinda-hover);
+  border-color: var(--color-guinda-hover);
+}
+
+.site-footer {
+  width: 100%;
+}
+
+.site-footer__inner {
+  width: calc(100% - 80px);
+  margin: 0 auto;
+  background-color: var(--color-blanco);
+  border-top: 1px solid var(--color-borde-suave);
+  padding: 18px 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+}
+
+.site-footer__copy {
+  font-size: 0.85rem;
+  color: var(--color-texto-secundario);
+}
+
+.site-footer__links {
+  list-style: none;
+  display: flex;
+  gap: 16px;
+}
+
+.site-footer__link {
+  font-size: 0.85rem;
+  color: var(--color-guinda);
+  text-decoration: none;
+}
+
+.site-footer__link:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 960px) {
+  .page-sheet,
+  .site-footer__inner {
+    width: calc(100% - 32px);
+    padding-left: 32px;
+    padding-right: 32px;
+  }
+}
+
+@media (max-width: 680px) {
+  .site-header__inner,
+  .page-sheet,
+  .site-footer__inner {
     width: 100%;
-    padding: 11px;
-    border: 1px solid #cccccc;
-    border-radius: 6px;
-    background: #ffffff;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 15px;
-}
+    padding-left: 20px;
+    padding-right: 20px;
+  }
 
-.campo textarea {
-    resize: vertical;
-}
+  .form-row {
+    grid-template-columns: 1fr;
+  }
 
-.campo input:focus,
-.campo select:focus,
-.campo textarea:focus {
-    outline: 2px solid #6b1d2f;
-    border-color: #6b1d2f;
-}
-
-.aviso {
-    margin: 15px 0;
-    font-size: 14px;
-    color: #555555;
-}
-
-button {
-    padding: 12px 24px;
-    border: none;
-    border-radius: 25px;
-    background: #6b1d2f;
-    color: #ffffff;
-    font-size: 15px;
-    cursor: pointer;
-}
-
-button:hover {
-    background: #501423;
-}
-
-@media (max-width: 700px) {
-    body {
-        margin: 0 12px;
-    }
-
-    .header {
-        margin: 0 -12px;
-    }
-
-    .contenedor_principal {
-        flex-direction: column;
-        padding: 10px;
-    }
-
-    .columna-izquierda,
-    .columna-derecha {
-        width: 100%;
-    }
-
-    .seccion {
-        padding: 10px;
-    }
+  .form-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
 }

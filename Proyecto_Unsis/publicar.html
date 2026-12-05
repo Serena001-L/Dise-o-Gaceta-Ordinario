@@ -3,49 +3,45 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Publicar Convocatoria · Gaceta Universitaria</title>
+  <title>Publicar Convocatoria · Gaceta UNSIS</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="css/variables.css">
-  <link rel="stylesheet" href="css/base.css">
-  <link rel="stylesheet" href="css/layout.css">
-  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="publicar.css">
 </head>
 <body>
-
-  <!-- CABECERA COMPARTIDA -->
   <header class="site-header">
     <div class="container site-header__inner">
-      <a href="index.html" class="site-header__brand">Gaceta Universitaria</a>
+      <a href="index.html" class="site-header__brand">Gaceta UNSIS</a>
       <nav class="site-nav" aria-label="Navegación principal">
-        <ul class="site-nav__list">
-          <li><a href="index.html" class="site-nav__link">Inicio</a></li>
-          <li><a href="index.html" class="site-nav__link">Convocatorias</a></li>
+       <ul class="site-nav__list">
+          <li><a href="inicio.html" class="site-nav__link">Inicio</a></li>
           <li><a href="publicar.html" class="site-nav__link site-nav__link--active" aria-current="page">Publicar</a></li>
+          <li><a href="avisos.html" class="site-nav__link">Avisos</a></li>
+          <li><a href="Eventos.html" class="site-nav__link">Eventos</a></li>
+          <li><a href="Convocatorias.html" class="site-nav__link">Convocatorias</a></li>
+          <li><a href="Noticias.html" class="site-nav__link">Noticias</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <!-- CONTENIDO PRINCIPAL: FORMULARIO -->
   <main class="main-content">
-    <div class="container">
+    <div class="container page-sheet">
       
       <header class="page-header">
         <h1 class="page-header__title">Nueva Convocatoria</h1>
-        <p class="page-header__subtitle" style="color: var(--color-text-secondary); margin-top: 0.5rem; font-size: 0.9375rem;">
+        <p class="page-header__subtitle">
           Completa los campos requeridos para agregar un nuevo evento o aviso al sistema.
         </p>
       </header>
 
-      <div class="form-container" style="background-color: var(--color-bg-surface); border: 1px solid var(--color-border-light); border-radius: var(--radius-lg); padding: var(--space-xl); max-width: 800px;">
+      <div class="form-container">
         
         <form action="index.html" method="get" class="announcement-form">
           
-          <!-- TÍTULO DE LA CONVOCATORIA -->
-          <div class="form-group" style="margin-bottom: var(--space-lg);">
-            <label for="titulo" class="form-label">Título de la convocatoria <span style="color: #6A1B1B;">*</span></label>
+          <div class="form-group">
+            <label for="titulo" class="form-label">Título de la convocatoria <span class="form-required">*</span></label>
             <input 
               type="text" 
               id="titulo" 
@@ -58,11 +54,10 @@
             <small class="form-help">Mínimo 5 caracteres.</small>
           </div>
 
-          <!-- CATEGORÍA Y ESTADO -->
-          <div class="form-row" style="display: grid; grid-template-columns: 1fr; gap: var(--space-lg); margin-bottom: var(--space-lg);">
+          <div class="form-row">
             
             <div class="form-group">
-              <label for="categoria" class="form-label">Categoría <span style="color: #6A1B1B;">*</span></label>
+              <label for="categoria" class="form-label">Categoría <span class="form-required">*</span></label>
               <select id="categoria" name="categoria" class="form-input form-select" required>
                 <option value="" disabled selected>Selecciona una categoría</option>
                 <option value="Becas">Becas</option>
@@ -74,7 +69,7 @@
             </div>
 
             <div class="form-group">
-              <label for="estado" class="form-label">Estado de la convocatoria <span style="color: #6A1B1B;">*</span></label>
+              <label for="estado" class="form-label">Estado de la convocatoria <span class="form-required">*</span></label>
               <select id="estado" name="estado" class="form-input form-select" required>
                 <option value="" disabled selected>Selecciona el estado</option>
                 <option value="Vigente">Vigente</option>
@@ -84,11 +79,10 @@
 
           </div>
 
-          <!--  FECHA LÍMITE Y DIRIGIDO A -->
-          <div class="form-row" style="display: grid; grid-template-columns: 1fr; gap: var(--space-lg); margin-bottom: var(--space-lg);">
+          <div class="form-row">
             
             <div class="form-group">
-              <label for="fecha" class="form-label">Fecha límite <span style="color: #6A1B1B;">*</span></label>
+              <label for="fecha" class="form-label">Fecha límite <span class="form-required">*</span></label>
               <input 
                 type="date" 
                 id="fecha" 
@@ -99,7 +93,7 @@
             </div>
 
             <div class="form-group">
-              <label for="dirigido" class="form-label">Dirigido a <span style="color: #6A1B1B;">*</span></label>
+              <label for="dirigido" class="form-label">Dirigido a <span class="form-required">*</span></label>
               <input 
                 type="text" 
                 id="dirigido" 
@@ -112,9 +106,8 @@
 
           </div>
 
-          <!-- ENLACE O ARCHIVO -->
-          <div class="form-group" style="margin-bottom: var(--space-xl);">
-            <label for="enlace" class="form-label">URL de Bases / Enlace externo <span style="color: #6A1B1B;">*</span></label>
+          <div class="form-group">
+            <label for="enlace" class="form-label">URL de Bases / Enlace externo <span class="form-required">*</span></label>
             <input 
               type="url" 
               id="enlace" 
@@ -126,10 +119,9 @@
             <small class="form-help">Debe incluir el protocolo web (https://).</small>
           </div>
 
-          <!-- BOTONES DE ACCIÓN -->
-          <div class="form-actions" style="display: flex; gap: var(--space-md); justify-content: flex-end;">
-            <a href="index.html" class="btn btn--outline" style="width: auto; padding-inline: var(--space-lg);">Cancelar</a>
-            <button type="submit" class="btn btn--primary" style="width: auto; padding-inline: var(--space-xl); background-color: var(--color-accent-dark); color: var(--color-text-inverse); border: none;">Publicar convocatoria</button>
+          <div class="form-actions">
+            <a href="index.html" class="btn btn--outline">Cancelar</a>
+            <button type="submit" class="btn btn--primary">Publicar convocatoria</button>
           </div>
 
         </form>
@@ -138,16 +130,11 @@
     </div>
   </main>
 
-  <!-- PIE DE PÁGINA COMPARTIDO -->
   <footer class="site-footer">
     <div class="container site-footer__inner">
-      <p class="site-footer__copy">&copy; 2026 Gaceta Universitaria · Órgano Informativo Oficial</p>
-      <ul class="site-footer__links">
-        <li><a href="#directorio" class="site-footer__link">Directorio</a></li>
-        <li><a href="#aviso-privacidad" class="site-footer__link">Aviso de privacidad</a></li>
-        <li><a href="#contacto" class="site-footer__link">Contacto</a></li>
-      </ul>
+      <p class="site-footer__copy">Universidad de la Sierra Sur | Gaceta Universitaria</p>
     </div>
+  </footer>
   </footer>
 
 </body>
