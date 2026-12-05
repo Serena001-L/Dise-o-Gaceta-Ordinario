@@ -4,133 +4,117 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Formulario para enviar noticias a Gaceta UNSIS.">
+    <meta name="description" content="Formulario para publicar noticias en Gaceta UNSIS.">
+
     <title>Publicar noticia | Gaceta UNSIS</title>
-    <link rel="stylesheet" href="publicar.css">
+
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
+
     <header class="header">
         <h1>Publicar una noticia</h1>
-        <p>Comparte las actividades, acontecimientos y logros de la comunidad universitaria.</p>
+        <p>Comparte información relevante de la comunidad universitaria en Gaceta UNSIS.</p>
     </header>
 
     <div class="instrucciones">
-        <h2>Instrucciones</h2>
-        <p>1. Completa tu información.</p>
-        <p>2. Selecciona la categoría correspondiente y redacta la noticia, responde a las preguntas: ¿Qué pasó?,
-            ¿Quiénes participaron?, ¿Cuándo y dónde ocurrió?.</p>
-        <p>3. Adjunta una fotografía de evidencia alusiva a la noticia. Este archivo es obligatorio.</p>
-        <p>4. Verifica la información antes de presionar el botón Enviar noticia.</p>
+        <h3>Instrucciones</h3>
+        <ul>
+            <li>Completa todos los campos solicitados.</li>
+            <li>Selecciona tu nombre en la lista de editores registrados.</li>
+            <li>Redacta la noticia de manera clara y ordenada.</li>
+            <li>Agrega una fotografía relacionada con la noticia.</li>
+        </ul>
     </div>
 
-    <form action="" method="post" enctype="multipart/form-data">
-        <div class="contenedor_principal">
+    <main class="contenedor_principal">
 
-            <div class="columna-izquierda">
-                <div class="seccion">
-                    <fieldset>
-                        <legend>1. Datos del alumno</legend>
-                        <p>
-                            <label for="nombre_alumno">Nombre completo:</label>
-                            <input type="text" id="nombre_alumno" name="nombre_alumno"
-                                placeholder="Ej. Kevin Alfonso López Cruz" required autofocus>
-                        </p>
+        <div class="columna-izquierda">
 
-                        <p>
-                            <label for="semestre">Semestre:</label>
-                            <input type="number" id="semestre" name="semestre" min="1" max="12" step="1"
-                                placeholder="Del 1 al 12" required>
-                        </p>
+            <section class="seccion">
 
-                        <p>
-                            <label for="carrera">Carrera:</label>
-                            <select id="carrera" name="carrera" required>
-                                <option value="" disabled selected>-- Selecciona tu carrera --</option>
-                                <option value="administracion-publica">Administración Pública</option>
-                                <option value="ciencias-biomedicas">Ciencias Biomédicas</option>
-                                <option value="ciencias-empresariales">Ciencias Empresariales</option>
-                                <option value="enfermeria">Enfermería</option>
-                                <option value="administracion-municipal">Administración Municipal</option>
-                                <option value="informatica">Informática</option>
-                                <option value="medicina">Medicina</option>
-                                <option value="nutricion">Nutrición</option>
-                                <option value="odontologia">Odontología</option>
+                <fieldset>
+                    <legend>1. Información de la noticia</legend>
+
+                    <form action="" method="post" enctype="multipart/form-data">
+
+                        <div class="campo">
+                            <label for="editor">Nombre del editor:</label>
+
+                            <select id="editor" name="editor" required>
+                                <option value="">Selecciona un editor</option>
                             </select>
-                        </p>
+                        </div>
 
-                        <p>
-                            <label for="correo">Correo electrónico:</label>
-                            <input type="email" id="correo" name="correo" placeholder="Ej. alumno@unsis.edu.mx"
-                                required>
-                        </p>
-
-                        <p>
-                            <label for="telefono">Teléfono de contacto:</label>
-                            <input type="tel" id="telefono" name="telefono" placeholder="Ej. 9511234567" minlength="10"
-                                maxlength="10" pattern="[0-9]{10}" title="Ingresa un teléfono de 10 dígitos." required>
-                        </p>
-                    </fieldset>
-                </div>
-
-                <div class="seccion">
-                    <fieldset>
-                        <legend>2. Información de la noticia</legend>
-
-                        <p>
+                        <div class="campo">
                             <label for="titulo">Título de la noticia:</label>
                             <input type="text" id="titulo" name="titulo" placeholder="Escribe el título de la noticia"
                                 required>
-                        </p>
+                        </div>
 
-                        <p>
+                        <div class="campo">
                             <label for="categoria">Categoría:</label>
+
                             <select id="categoria" name="categoria" required>
-                                <option value="" disabled selected>-- Selecciona una categoría --</option>
-                                <option value="academica">Académica</option>
-                                <option value="deportiva">Deportiva</option>
-                                <option value="cultural">Cultural</option>
-                                <option value="investigacion">Investigación</option>
+                                <option value="">Selecciona una categoría</option>
+                                <option value="Academica">Académica</option>
+                                <option value="Deportiva">Deportiva</option>
+                                <option value="Cultural">Cultural</option>
+                                <option value="Investigacion">Investigación</option>
                             </select>
+                        </div>
+
+                        <div class="campo">
+                            <label for="cuerpo">Contenido de la noticia:</label>
+                            <textarea id="cuerpo" name="cuerpo" rows="9"
+                                placeholder="Escribe el contenido de la noticia en un máximo de 150 palabras."
+                                required></textarea>
+                        </div>
+
+                        <p class="aviso">
+                            Revisa la ortografía y asegúrate de que la información sea clara y verídica.
                         </p>
 
-                        <p>
-                            <label for="cuerpo">Cuerpo de la noticia:</label>
-                            <textarea id="cuerpo" name="cuerpo" rows="9"
-                                placeholder="Se escribe en un máximo de 150 palabras." minlength="150"
-                                required></textarea>
+                        <p class="aviso">
+                            La noticia será revisada antes de su publicación en Gaceta UNSIS.
                         </p>
-                        <br>
-                        <p>Antes de enviar, comprueba que los datos sean correctos y que la fotografía corresponda a la
-                            noticia.</p>
-                        <p>La información será utilizada para revisar y preparar la publicación en Gaceta UNSIS.</p>
+
                         <button type="submit">Enviar noticia</button>
 
-                    </fieldset>
-                </div>
-            </div>
+                    </form>
+                </fieldset>
 
-            <div class="columna-derecha">
-                <div class="seccion">
-                    <fieldset>
-                        <legend>3. Fotografía</legend>
-
-                        <p>
-                            <label for="fotografia">Añadir fotografía (obligatoria):</label>
-                            <input type="file" id="fotografia" name="fotografia" accept="image/*" required>
-                        </p>
-
-                        <p>
-                            <label for="pie_foto">Pie de foto:</label>
-                            <textarea id="pie_foto" name="pie_foto" rows="4" maxlength="250"
-                                placeholder="Describe brevemente lo que aparece en la fotografía..."></textarea>
-                        </p>
-                    </fieldset>
-                </div>
-            </div>
+            </section>
 
         </div>
-    </form>
+
+        <div class="columna-derecha">
+
+            <section class="seccion">
+
+                <fieldset>
+                    <legend>2. Fotografía</legend>
+
+                    <div class="campo">
+                        <label for="fotografia">Selecciona una fotografía:</label>
+                        <input type="file" id="fotografia" name="fotografia" accept="image/*" required>
+                    </div>
+
+                    <div class="campo">
+                        <label for="pie_foto">Pie de foto:</label>
+                        <textarea id="pie_foto" name="pie_foto" rows="5" maxlength="250"
+                            placeholder="Describe brevemente la fotografía (máximo 250 caracteres)."></textarea>
+                    </div>
+
+                </fieldset>
+
+            </section>
+
+        </div>
+
+    </main>
+
 </body>
 
 </html>

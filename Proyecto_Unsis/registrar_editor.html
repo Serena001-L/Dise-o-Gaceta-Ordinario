@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Formulario para registrar editores de Gaceta UNSIS.">
+
+    <title>Registrar editor | Gaceta UNSIS</title>
+
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="pagina-editor">
+
+    <header class="header">
+        <h1>Registrar editor</h1>
+        <p>Formulario para registrar a los estudiantes que participarán como editores de Gaceta UNSIS.</p>
+    </header>
+
+    <main class="contenedor-editor">
+
+        <section class="seccion-editor">
+
+            <h2>Datos del editor</h2>
+
+            <p class="descripcion-editor">
+                Completa los siguientes campos para registrar los datos del editor.
+            </p>
+
+            <form action="" method="post">
+
+                <div class="campo-editor">
+                    <label for="nombre_editor">Nombre completo:</label>
+                    <input type="text" id="nombre_editor" name="nombre_editor" placeholder="Escribe tu nombre completo"
+                        required>
+                </div>
+
+                <div class="campo-editor">
+                    <label for="semestre">Semestre:</label>
+                    <input type="number" id="semestre" name="semestre" min="1" max="12" placeholder="Ejemplo: 5"
+                        required>
+                </div>
+
+                <div class="campo-editor">
+                    <label for="carrera">Carrera:</label>
+
+                    <select id="carrera" name="carrera" required>
+                        <option value="">Selecciona tu carrera</option>
+                        <option value="Licenciatura en Informática">Licenciatura en Informática</option>
+                        <option value="Licenciatura en Administración Pública">Licenciatura en Administración Pública
+                        </option>
+                        <option value="Licenciatura en Ciencias Empresariales">Licenciatura en Ciencias Empresariales
+                        </option>
+                        <option value="Licenciatura en Enfermería">Licenciatura en Enfermería</option>
+                        <option value="Licenciatura en Medicina">Licenciatura en Medicina</option>
+                        <option value="Licenciatura en Nutrición">Licenciatura en Nutrición</option>
+                        <option value="Licenciatura en Odontología">Licenciatura en Odontología</option>
+                        <option value="Licenciatura en Ciencias Biomédicas">Licenciatura en Ciencias Biomédicas</option>
+                    </select>
+                </div>
+
+                <div class="campo-editor">
+                    <label for="correo">Correo electrónico:</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+                </div>
+
+                <div class="campo-editor">
+                    <label for="telefono">Teléfono:</label>
+                    <input type="tel" id="telefono" name="telefono" pattern="[0-9]{10}" maxlength="10"
+                        placeholder="Ingresa 10 dígitos" required>
+                </div>
+
+                <div class="botones-editor">
+                    <button type="submit">Registrar editor</button>
+                    <button type="reset" class="btn-limpiar">Limpiar formulario</button>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

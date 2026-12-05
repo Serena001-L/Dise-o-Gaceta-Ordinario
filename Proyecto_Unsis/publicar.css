@@ -1,28 +1,33 @@
+
+html {
+    background: #ededed;
+}
+
 * {
     box-sizing: border-box;
 }
 
 body {
-    margin: 0;
-    padding: 0;
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: #f7f7f7;
-    color: #242424;
+    min-height: 100vh;
+    margin: 0 1cm;
+    display: flex;
+    flex-direction: column;
+    background: #ffffff;
+    color: #161616;
+    font: 16px/1.5 Arial, Helvetica, sans-serif;
 }
 
 .header {
-    background-color: #6B1D2F;
-    color: white;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: flex-start;
+    margin: 0 -1cm;
     padding: 30px 4%;
+    background: #6b1d2f;
+    color: #ffffff;
+    text-align: center;
 }
 
 .header h1 {
-    font-size: 22px;
     margin: 0 0 8px;
+    font-size: 30px;
 }
 
 .header p {
@@ -31,114 +36,139 @@ body {
 
 .instrucciones {
     width: 92%;
+    max-width: 1100px;
     margin: 24px auto;
     padding: 16px 20px;
-    background-color: #F9FAFB;
-    border-left: 5px solid #6B1D2F;
+    background: #f9fafb;
+    border-left: 5px solid #6b1d2f;
     border-radius: 8px;
 }
 
-.instrucciones h2 {
+.instrucciones h3 {
     margin-top: 0;
-    font-size: 18px;
+    color: #6b1d2f;
 }
 
-.instrucciones p {
-    margin: 8px 0;
+.instrucciones ul {
+    margin-bottom: 0;
 }
 
 .contenedor_principal {
     width: 92%;
-    margin: 24px auto 40px;
+    max-width: 1100px;
+    margin: 6px auto 40px;
     display: flex;
-    gap: 22px;
-    align-items: flex-start;
+    gap: 0;
+    align-items: stretch;
+    background: #f9fafb;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 16px;
 }
 
 .columna-izquierda,
 .columna-derecha {
     flex: 1;
     min-width: 0;
-    background-color: white;
-    padding: 16px;
-    border-radius: 12px;
+    padding: 0;
+    background: transparent;
 }
 
 .seccion {
-    background-color: #F9FAFB;
-    padding: 16px;
-    margin-bottom: 18px;
-    border: 1px solid #e0e0e0;
-    border-radius: 12px;
-}
-
-.seccion:last-child {
+    height: 100%;
     margin-bottom: 0;
+    padding: 16px;
+    background: transparent;
+    border: none;
+    border-radius: 0;
 }
 
 fieldset {
-    border: 1px solid #e0e0e0;
-    border-radius: 8px;
-    padding: 16px;
     min-width: 0;
+    padding: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
 }
 
 legend {
     padding: 0 8px;
+    color: #6b1d2f;
     font-weight: bold;
-    color: #6B1D2F;
 }
 
-.seccion p {
-    margin: 14px 0;
+.campo {
+    margin-bottom: 20px;
 }
 
-label {
+.campo label {
     display: block;
     margin-bottom: 7px;
     font-weight: bold;
 }
 
-input,
-select,
-textarea {
+.campo input,
+.campo select,
+.campo textarea {
     width: 100%;
-    padding: 11px 13px;
-    border: 1px solid #bdbdbd;
-    border-radius: 8px;
-    background-color: white;
-    color: #242424;
+    padding: 11px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background: #ffffff;
     font-family: Arial, Helvetica, sans-serif;
-    font-size: 14px;
+    font-size: 15px;
 }
 
-textarea {
+.campo textarea {
     resize: vertical;
-    min-height: 100px;
 }
 
-input[type="file"] {
-    padding: 9px;
+.campo input:focus,
+.campo select:focus,
+.campo textarea:focus {
+    outline: 2px solid #6b1d2f;
+    border-color: #6b1d2f;
 }
 
-input:focus,
-select:focus,
-textarea:focus {
-    outline: 2px solid #6B1D2F;
-    outline-offset: 1px;
+.aviso {
+    margin: 15px 0;
+    font-size: 14px;
+    color: #555555;
 }
 
 button {
-    width: 100%;
-    padding: 13px 20px;
+    padding: 12px 24px;
     border: none;
     border-radius: 25px;
-    background-color: #6B1D2F;
-    color: white;
+    background: #6b1d2f;
+    color: #ffffff;
     font-size: 15px;
     cursor: pointer;
 }
 
 button:hover {
-    background-color: #521525;
+    background: #501423;
+}
+
+@media (max-width: 700px) {
+    body {
+        margin: 0 12px;
+    }
+
+    .header {
+        margin: 0 -12px;
+    }
+
+    .contenedor_principal {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    .columna-izquierda,
+    .columna-derecha {
+        width: 100%;
+    }
+
+    .seccion {
+        padding: 10px;
+    }
 }
